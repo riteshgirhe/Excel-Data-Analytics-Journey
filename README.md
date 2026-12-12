@@ -39,11 +39,10 @@ Each lesson includes learning materials and practical exercises to strengthen my
 | Lesson | Topic |
 |---|---|
 | 13 | Power Pivot in Excel |
-| 14 | Date and Time DAX in Excel |
-| 15 | Advanced DAX *(Planned)* |
-| 16 | Advanced Pivot Tables *(Planned)* |
-| 17 | Excel 365 Functions *(Planned)* |
-| 18 | AI in Excel *(Planned)* |
+| 14 | Time Intelligence DAX in Power Pivot |
+| 15 | Office 365 Formulas in Excel |
+| 16 | AI in Excel *(Planned)* |
+| 17 | Claude AI Extension in Excel *(Planned)* |
 
 ## Skills Covered
 
@@ -85,7 +84,8 @@ Excel-Data-Analytics-Journey/
 ├── Lesson 11: Pivot Table in Excel/
 ├── Lesson 12: Dashboard in Excel/
 ├── Lesson 13: Power Pivot in Excel/
-└── Lesson 14: Date and Time DAX in Excel/
+├── Lesson 14: Time Intelligence DAX in Power Pivot/
+└── Lesson 15: Office 365 Formulas in Excel/
 ```
 
 ## Learning Approach
