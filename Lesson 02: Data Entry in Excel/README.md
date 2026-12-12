@@ -31,4 +31,4 @@ This lesson explains how to enter, edit and manage data in Excel, and how to sav
 
 ## Next Lesson
 
-[Lesson 03: Essential Formulas](../03-essential-formulas/)
+[Lesson 03: Essential Formulas in Excel](../Lesson%2003%3A%20Essential%20Formulas%20in%20Excel/)
