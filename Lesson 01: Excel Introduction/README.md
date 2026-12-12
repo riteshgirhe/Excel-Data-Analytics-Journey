@@ -44,4 +44,5 @@ The full list is in the "Keyboard Shortcuts" sheet.
 
 ## Next Lesson
 
+
 [Lesson 02: Data Entry in Excel](../Lesson%2002%3A%20Data%20Entry%20in%20Excel/)
